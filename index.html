@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recruit Assistant</title>
+<style>html,body{margin:0;height:100%;background:#fff}</style>
+</head>
+<body>
+<script src="https://ziaagents.zoho.in/resources/addon-chat/assets/js/agents-chat-sdk.js"></script>
+<agents-chatkit ziaAgents='{
+    id:"sgODoEEZbdonWxuG0CODIF2W2aISbuAAViT10N3Z-MHC_dybZaQvIUYpA--fDWav9ojQFETLuuo8"
+}'></agents-chatkit>
+<script>
+// Open the chat window on load (the web tab is only for chatting).
+(function openChat(tries){
+  var bot=document.querySelector('.agents-chat-bot');
+  if(bot && bot.classList.contains('minimized')){
+    var l=document.querySelector('.agents-chat-launcher'); if(l){ l.click(); return; }
+  } else if(bot){ return; }
+  if(tries<60) setTimeout(function(){openChat(tries+1)},250);
+})(0);
+</script>
+</body>
+</html>
